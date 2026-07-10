@@ -1,0 +1,4 @@
+sv work ../../rtl/uart_rx.sv \
+        ../../rtl/tick_generator.sv \
+        uart_rx_if.sv \
+        uart_rx_tb.sv
